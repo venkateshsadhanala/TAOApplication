@@ -18,5 +18,5 @@ public class Tao {
 	private String email;
 	private String village;
 	private String street;
-
+	private String phno;
 }
